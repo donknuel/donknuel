@@ -1,53 +1,80 @@
+# Hi, I'm Emmanuel 👋
 
-Emmanuel Kuku
-Cybersecurity | SOC | Digital Forensics | Python
+Cybersecurity graduate with a strong interest in **Security Operations, Digital Forensics, Incident Response, and Security Automation**.
 
-Cybersecurity graduate building practical skills in
-Security Operations, Incident Response, Digital Forensics
-and Security Automation.
----
+I enjoy building practical cybersecurity projects that combine security analysis with programming, machine learning, and data-driven investigation.
 
-## 🔭 I’m currently
-- Completing **TryHackMe SOC Level 1 (SAL1)** certification
-- Building **hands-on SOC labs** and documenting real-world scenarios
-- Sanitizing and publishing **cybersecurity projects** on GitHub
+## 🔐 Cybersecurity Interests
 
----
+* Security Operations / SOC Analysis
+* Digital Forensics
+* Incident Response
+* Phishing Analysis
+* Network Security
+* Security Automation
+* Threat Detection
 
-## 🌱 I’m learning
-- Security Operations Center (SOC) workflows  
-- Incident Response & Log Analysis  
-- Digital Forensics tools (Autopsy, SIFT Workstation)  
-- Python for security automation
+## 🛠️ Technical Skills
 
----
+**Languages**
 
-## 💻 Projects
-Here are a few projects I’m proud of:
+* Python
+* Java
+* JavaScript
 
-### Telegram Bot Projects (Currently Private)
-- Real-time bot for notifications & portfolio tracking  
-- **Sanitized code available** for public review → handles API keys securely
+**Cybersecurity / Technical**
 
-### Portfolio Management Web App (Currently Private)
-- Full-stack web app to manage investment portfolios  
-- Documented architecture, tech stack, and security practices
+* Email and phishing analysis
+* Log analysis
+* Digital forensics
+* Network analysis
+* Machine learning for cybersecurity
+* Git / GitHub
+* Linux fundamentals
 
-### Email Phishing Detection Using ML (Currently Private)
-- Phishing Detection using raw data from email .eml files  
-- Documented architecture, tech stack, and security practices
+**Tools & Libraries**
 
-> *Full project write-ups & lab documentation will be available in pinned repositories.*
+* Scikit-learn
+* Pandas
+* Jupyter Notebook
+* Matplotlib
+* Autopsy
+* SIFT Workstation
+* Visual Studio Code
 
----
+## 🚀 Featured Project
 
-## 📫 How to reach me
-- LinkedIn: https://www.linkedin.com/in/demilade-kuku/  
-- Email: kukuemmanuel32@gmail.com
-- Portfolio: In progress
+### [Phishing Email Detector](https://github.com/donknuel/phishing-email-detector)
 
----
+Machine-learning based phishing email detection system combining email metadata, textual analysis, feature engineering, and multiple classification algorithms.
 
-## ⚡ Fun fact
-- Security enthusiast who loves **solving SOC alerts and forensic puzzles**
-- Trying to be an Active contributor to personal GitHub labs and CTF write-ups
+**Models evaluated:**
+
+* Random Forest
+* Multinomial Naive Bayes
+* Logistic Regression
+* Stacking Ensemble
+
+**Best result:** Random Forest achieved approximately **99.57% accuracy** and **99.57% F1 score** during project evaluation.
+
+The project includes preprocessing, feature engineering, NLP techniques, model comparison, confusion matrices, precision-recall evaluation, and external dataset documentation.
+
+## 📚 Currently Developing
+
+I am continuing to build practical cybersecurity projects focused on:
+
+* SOC workflows
+* Security log analysis
+* Digital forensic investigations
+* Threat detection
+* Python security automation
+
+## 🎯 Career Focus
+
+I am interested in opportunities including:
+
+**Cybersecurity Analyst · SOC Analyst · Junior Security Analyst · Digital Forensics · IT Security**
+
+## 📫 Connect
+
+Feel free to explore my repositories and projects.
