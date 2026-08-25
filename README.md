@@ -1,7 +1,10 @@
 
-# Hi, I’m Emmanuel 👋
-Cybersecurity graduate | SOC Analyst-in-Training | Digital Forensics Enthusiast
+Emmanuel Kuku
+Cybersecurity | SOC | Digital Forensics | Python
 
+Cybersecurity graduate building practical skills in
+Security Operations, Incident Response, Digital Forensics
+and Security Automation.
 ---
 
 ## 🔭 I’m currently
