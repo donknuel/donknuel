@@ -42,7 +42,7 @@ I enjoy building practical cybersecurity projects that combine security analysis
 * SIFT Workstation
 * Visual Studio Code
 
-## 🚀 Featured Project
+## 🚀 Featured Projects
 
 ### [Phishing Email Detector](https://github.com/donknuel/phishing-email-detector)
 
@@ -58,6 +58,14 @@ Machine-learning based phishing email detection system combining email metadata,
 **Best result:** Random Forest achieved approximately **99.57% accuracy** and **99.57% F1 score** during project evaluation.
 
 The project includes preprocessing, feature engineering, NLP techniques, model comparison, confusion matrices, precision-recall evaluation, and external dataset documentation.
+
+
+### Active Directory Home Lab (https://github.com/donknuel/active-directory-home-lab)
+
+Windows Server 2022 domain controller (AD DS + DNS) in VirtualBox,
+with an OU structure (Admins, Employees, Finance, HR, IT), a
+domain-joined Windows client, and verified health checks including
+LDAP SRV records and dcdiag. Hardening and SIEM monitoring in progress.
 
 ## 📚 Currently Developing
 
