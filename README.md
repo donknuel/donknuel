@@ -31,6 +31,7 @@ I enjoy building practical cybersecurity projects that combine security analysis
 * Machine learning for cybersecurity
 * Git / GitHub
 * Linux fundamentals
+* Active Directory, Windows Server
 
 **Tools & Libraries**
 
